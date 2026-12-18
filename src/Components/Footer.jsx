@@ -2,8 +2,8 @@ import { FaDiscord, FaTwitter, FaGithub , FaLinkedin  } from "react-icons/fa";
 
 const socialLinks = [
   { href: "https://discord.com", icon: <FaDiscord /> },
-  { href: "https://twitter.com", icon: <FaTwitter /> },
-  { href: "https://github.com", icon: <FaGithub /> },
+  { href: "https://x.com/_RiteshAwadhiya", icon: <FaTwitter /> },
+  { href: "https://github.com/Riteshawadhiya9", icon: <FaGithub /> },
   { href: "https://linkedin.com", icon: <FaLinkedin /> },
   // { href: "https://youtube.com", icon: <FaYoutube /> },
   // { href: "https://medium.com", icon: <FaMedium /> },
